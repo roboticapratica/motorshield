@@ -1,4 +1,5 @@
 ![GitHub](https://img.shields.io/github/license/roboticapratica/motorshield)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
 # Configuração do Motor Shield L293D no Arduino
 ![motor shield L293D](https://raw.githubusercontent.com/roboticapratica/motorshield/main/img/motorshield.jpg)
 
